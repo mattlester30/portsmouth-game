@@ -7,6 +7,7 @@ window.PF_HISTORY=[
 {year:1977,q:3,id:'brewery_arcade',mode:'opportunity',kind:'downtown',title:'Brewery Arcade adaptive-reuse opportunity',pressure:30,source:'https://www.sciotolibrary.org/history/items/show/30555'},
 {year:1978,q:2,id:'grant_bridge_repair',mode:'fixed',kind:'infrastructure',title:'Grant Bridge closes for major cable repairs',pressure:88,source:'https://www.sciotolibrary.org/history/items/show/5314'},
 {year:1980,q:1,id:'mitchellace',mode:'opportunity',kind:'employer',title:'Mitchellace opportunity at former Williams plant',pressure:45,source:'https://www.sciotolibrary.org/history/items/show/18014'},
+{year:1981,q:0,id:'huntington_mall',mode:'pressure',kind:'retail',title:'Huntington Mall opens in Barboursville and threatens Portsmouth regional retail',pressure:82,source:'https://www.wvencyclopedia.org/entries/323'},
 {year:1983,q:1,id:'sternwheel',mode:'opportunity',kind:'tourism',title:'First Sternwheel Regatta',pressure:25,source:'https://www.sciotolibrary.org/history/items/show/17730'},
 {year:1983,q:2,id:'sears_review',mode:'pressure',kind:'retail',title:'Sears reviews its downtown Portsmouth store',pressure:78,source:'https://www.sciotolibrary.org/history/items/show/21740'},
 {year:1984,q:1,id:'shawnee_feasibility',mode:'opportunity',kind:'education',title:'Four-year Shawnee feasibility study',pressure:40,source:'https://shawnee.edu/about-us/presidents-office/past-presidents.html'},
