@@ -24,6 +24,7 @@ employers:[
 {id:'dayton',name:'Dayton-Walther Portsmouth Division',sector:'manufacturing',district:'industrial',jobs:430,risk:32,relationship:50,facility:72,wage:73,status:'Operating',historical:true},
 {id:'osco',name:'OSCO Industries / Portsmouth Casting',sector:'foundry',district:'industrial',jobs:360,risk:36,relationship:50,facility:69,wage:74,status:'Operating',historical:true}
 ],
+schools:{portsmouth:{name:'Portsmouth City Schools',enrollment:6200,relationship:70},newboston:{name:'New Boston Schools',enrollment:1200,relationship:66},clay:{name:'Clay Schools',enrollment:900,relationship:62},east:{name:'East / Sciotoville Schools',enrollment:1500,relationship:64}},
 institutions:{
  shawnee:{name:'OU-Portsmouth / Scioto Technical roots',stage:'pre-merger',enrollment:1600,jobs:220,campus:45,relationship:60,programs:['General Studies','Technical Training'],football:false,footballCampaign:0},
  healthcare:{name:'Scioto Memorial / local hospitals',stage:'separate hospitals',jobs:1100,capacity:65,relationship:65}
